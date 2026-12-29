@@ -1,0 +1,56 @@
+
+{
+  "categories": [
+    { "id": 1, "nom": "Maroquinerie", "slug": "maroquinerie" },
+    { "id": 2, "nom": "Céramique", "slug": "ceramique" },
+    { "id": 3, "nom": "Textile", "slug": "textile" },
+    { "id": 4, "nom": "Cosmétiques", "slug": "cosmetiques" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "titre": "Sac en cuir tanné",
+      "categoryId": 1,
+      "description": "Sac besace en cuir de chèvre tanné végétal.",
+      "prix": 89000,
+      "stock": 6,
+      "note": 4.7,
+      "nbAvis": 23,
+      "images": ["https://picsum.photos/seed/1/600/600"],
+      "creeLe": "2026-09-14"
+    },
+    {
+      "id": 2,
+      "titre": "Tajine décoratif",
+      "categoryId": 2,
+      "description": "Tajine en terre cuite peint à la main.",
+      "prix": 34900,
+      "stock": 12,
+      "note": 4.6,
+      "nbAvis": 38,
+      "images": ["https://picsum.photos/seed/2/600/600"],
+      "creeLe": "2026-10-02"
+    },
+    {
+      "id": 3,
+      "titre": "Savon noir à l'argan",
+      "categoryId": 4,
+      "description": "Savon noir traditionnel enrichi à l'huile d'argan.",
+      "prix": 4500,
+      "stock": 0,
+      "note": 4.2,
+      "nbAvis": 51,
+      "images": ["https://picsum.photos/seed/3/600/600"],
+      "creeLe": "2026-08-21"
+    }
+  ],
+  "users": [
+    { "id": 1, "nom": "Admin", "email": "admin@shoplite.ma", "password": "admin1234", "role": "admin" },
+    { "id": 2, "nom": "Salma", "email": "salma@exemple.ma", "password": "client1234", "role": "client" }
+  ],
+  "promos": [
+    { "id": 1, "code": "ETUDIANT10", "pourcentage": 10, "actif": true },
+    { "id": 2, "code": "SOLDES30", "pourcentage": 30, "actif": false }
+  ],
+  "orders": []
+}
